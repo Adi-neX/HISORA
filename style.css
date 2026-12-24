@@ -1865,3 +1865,21 @@ html[data-theme="light"] body {
   background: #ead9b8 url("bg-light.jpeg") center / 100% 100% no-repeat fixed !important;
 }
 .container { max-width: min(660px, 100%) !important; }
+@media (max-width: 700px) {
+  html body {
+    background: #2a1512 !important;
+    padding: 12px 22px 30px !important;
+  }
+  html[data-theme="light"] body { background: #ead9b8 !important; }
+
+  body::before, body::after {
+    content: ""; display: block !important;
+    position: fixed; top: 0; bottom: 0; width: 22px; z-index: -1;
+    background: url("bg-dark.jpeg") left top / auto 50vh repeat-y;
+  }
+  body::before { left: 0; }
+  body::after { right: 0; background-position: right top; }
+
+  html[data-theme="light"] body::before,
+  html[data-theme="light"] body::after { background-image: url("bg-light.jpeg"); }
+}
