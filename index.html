@@ -1,7 +1,8 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Simple Expense Tracker</title>
   <!-- Connects your CSS styling file -->
   <link rel="stylesheet" href="style.css">
@@ -9,17 +10,43 @@
 <body>
 
   <div class="container">
-    <h1>Expense Tracker</h1>
+    <!-- Compact Header with Theme Switcher -->
+    <div class="header-bar">
+      <h1>Expense Tracker</h1>
+     <button
+        type="button"
+        id="theme-toggle"
+        class="theme-toggle"
+        aria-pressed="false"
+        aria-label="Dark mode active, switch to light mode"
+      >
+        <span id="theme-icon" class="theme-icon" aria-hidden="true">☾</span>
+        <span id="theme-label">Dark Mode</span>
+      </button>
+    </div>
 
     <!-- Quick Fill Box -->
     <div class="quick-fill">
       <input type="text" id="quick-input" placeholder="e.g. 250 pizza yesterday">
       <button type="button" id="fill-btn">Fill</button>
     </div>
+    <p id="quick-fill-error" class="inline-alert error" aria-live="polite"></p>
+
+    <!-- Receipt Scanner -->
+    <div class="receipt-scanner">
+      <label for="receipt-input" class="scanner-label">Scan a Receipt Photo</label>
+      <div class="scanner-controls">
+        <input type="file" id="receipt-input" accept="image/*">
+        <button type="button" id="scan-btn">Scan Receipt</button>
+      </div>
+      <p id="scan-status" class="scan-status" aria-live="polite"></p>
+    </div>
 
     <!-- The Form -->
     <form id="expense-form">
-      <input type="number" id="amount" placeholder="Amount (₹)" required>
+      <input type="number" id="amount" placeholder="Amount (₹)" min="0.01" step="0.01" required>
+
+      <input type="text" id="description" placeholder="Description (e.g. Pizza, Auto fare)">
 
       <select id="category" required>
         <option value="">Select Category</option>
@@ -29,19 +56,47 @@
         <option value="Other">Other</option>
       </select>
 
+      <p id="suggestion-hint" class="suggestion-hint" aria-live="polite"></p>
+
       <input type="date" id="date" required>
 
       <button type="submit">Add Expense</button>
     </form>
+    <p id="unusual-warning" class="unusual-warning" aria-live="polite"></p>
+
+    <!-- Monthly Summary & Budget -->
+    <div class="monthly-summary">
+      <h2 class="summary-heading">This Month (<span id="current-month-label"></span>)</h2>
+
+      <div class="summary-grid">
+        <div class="summary-card">
+          <span class="summary-label">Month Total</span>
+          <strong class="summary-value">₹<span id="monthly-total">0</span></strong>
+        </div>
+        <div class="summary-card">
+          <span class="summary-label">Biggest Category</span>
+          <strong class="summary-value" id="biggest-category">None</strong>
+        </div>
+      </div>
+
+      <form id="budget-form" class="budget-form">
+        <input type="number" id="budget-input" placeholder="Monthly budget (₹)" min="1" step="0.01">
+        <button type="submit" id="save-budget-btn">Save Budget</button>
+      </form>
+
+      <p id="budget-status" class="budget-status" aria-live="polite"></p>
+    </div>
 
     <h2>Expenses</h2>
     <!-- Total display above the list -->
-    <p class="total">Total: ₹<span id="total-amount">0</span></p>
+    <p class="total">All-Time Total: ₹<span id="total-amount">0</span></p>
 
     <!-- Empty list where JavaScript will add items -->
     <ul id="expense-list"></ul>
   </div>
 
+  <!-- Pinned Tesseract.js CDN (runs OCR locally in your browser, no API key needed) -->
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@7.0.0/dist/tesseract.min.js"></script>
   <!-- Connects your JavaScript file -->
   <script src="script.js"></script>
 </body>

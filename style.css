@@ -1,116 +1,1022 @@
+/* --- Bahi-Khata Theme Tokens --- */
+
+/* Dark Mode (Default): Ledger Book on Dark Wood Under a Warm Desk Lamp */
+:root {
+  color-scheme: dark;
+
+  --desk-bg: #17100b;
+  --desk-bg-image:
+    radial-gradient(
+      ellipse 880px 640px at 50% 160px,
+      rgba(235, 174, 92, 0.2) 0%,
+      rgba(168, 106, 44, 0.08) 46%,
+      rgba(8, 5, 3, 0.52) 100%
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 220, 175, 0.025) 0px,
+      rgba(255, 220, 175, 0.025) 2px,
+      transparent 2px,
+      transparent 14px,
+      rgba(0, 0, 0, 0.14) 14px,
+      rgba(0, 0, 0, 0.14) 16px,
+      transparent 16px,
+      transparent 34px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent 0px,
+      transparent 48px,
+      rgba(92, 56, 28, 0.09) 48px,
+      rgba(92, 56, 28, 0.09) 76px,
+      transparent 76px,
+      transparent 128px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent 0px,
+      transparent 179px,
+      rgba(0, 0, 0, 0.24) 179px,
+      rgba(0, 0, 0, 0.24) 181px
+    );
+
+  --paper-bg: #261f17;
+  --paper-inset: #201a13;
+  --book-border: #4d3d2c;
+  --book-shadow:
+    0 20px 46px rgba(0, 0, 0, 0.72),
+    0 6px 16px rgba(0, 0, 0, 0.5);
+
+  --rule-line: rgba(218, 185, 132, 0.13);
+  --margin-line: rgba(196, 78, 72, 0.45);
+  --section-rule: rgba(218, 185, 132, 0.28);
+  --section-rule-strong: rgba(218, 185, 132, 0.48);
+  --ledger-col-rule: rgba(218, 185, 132, 0.24);
+  --row-alt-bg: rgba(255, 232, 194, 0.03);
+  --row-hover-bg: rgba(255, 224, 170, 0.07);
+
+  --cloth-red: #5e1519;
+  --cloth-binding: #3d0c0f;
+  --cloth-text: #f7ebd4;
+  --stitch-color: #d8b982;
+  --header-btn-bg: #461013;
+  --header-btn-hover: #721c21;
+  --header-btn-border: #c9a66b;
+
+  --ink-primary: #f2e5cb;
+  --ink-secondary: #cbb999;
+  --ink-muted: #9e8c6e;
+  --ink-blue: #93bce6;
+  --ink-blue-soft: rgba(147, 188, 230, 0.14);
+
+  --input-bg: #1d1711;
+  --input-border: #594835;
+  --input-focus: #93bce6;
+  --option-bg: #261f17;
+
+  --btn-bg: #352b20;
+  --btn-hover: #433627;
+  --btn-border: #6b5740;
+  --btn-text: #f2e5cb;
+
+  --btn-primary-bg: #7a1e23;
+  --btn-primary-hover: #8f242a;
+  --btn-primary-border: #b88c52;
+  --btn-primary-text: #fbf1de;
+
+  --stamp-red: #f0746b;
+  --stamp-warn: #f29463;
+  --stamp-bg: rgba(240, 116, 107, 0.1);
+
+  --ok-ink: #8fd19e;
+  --ok-bg: rgba(143, 209, 158, 0.1);
+  --ok-border: rgba(143, 209, 158, 0.45);
+
+  --info-ink: #93bce6;
+  --info-bg: rgba(147, 188, 230, 0.11);
+  --info-border: rgba(147, 188, 230, 0.45);
+
+  --cat-food-ink: #e8b86d;
+  --cat-food-border: rgba(232, 184, 109, 0.45);
+  --cat-transport-ink: #93bce6;
+  --cat-transport-border: rgba(147, 188, 230, 0.45);
+  --cat-shopping-ink: #d4a3c4;
+  --cat-shopping-border: rgba(212, 163, 196, 0.45);
+  --cat-other-ink: #cbb999;
+  --cat-other-border: rgba(203, 185, 153, 0.4);
+}
+
+/* Light Mode: Daylight Cream Ruled Bahi-Khata on a Warm Wooden Desk */
+[data-theme="light"] {
+  color-scheme: light;
+
+  --desk-bg: #c8b08e;
+  --desk-bg-image:
+    radial-gradient(
+      ellipse 980px 720px at 50% 180px,
+      rgba(255, 248, 232, 0.24) 0%,
+      rgba(130, 92, 52, 0.06) 62%,
+      rgba(74, 48, 22, 0.22) 100%
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 246, 228, 0.08) 0px,
+      rgba(255, 246, 228, 0.08) 2px,
+      transparent 2px,
+      transparent 13px,
+      rgba(94, 62, 30, 0.055) 13px,
+      rgba(94, 62, 30, 0.055) 15px,
+      transparent 15px,
+      transparent 33px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent 0px,
+      transparent 44px,
+      rgba(118, 80, 40, 0.06) 44px,
+      rgba(118, 80, 40, 0.06) 74px,
+      transparent 74px,
+      transparent 126px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent 0px,
+      transparent 179px,
+      rgba(76, 48, 22, 0.11) 179px,
+      rgba(76, 48, 22, 0.11) 181px
+    );
+
+  --paper-bg: #fbf5e6;
+  --paper-inset: #f4ebd6;
+  --book-border: #b8a37e;
+  --book-shadow:
+    0 16px 36px rgba(56, 36, 16, 0.28),
+    0 4px 10px rgba(56, 36, 16, 0.16);
+
+  --rule-line: rgba(34, 78, 130, 0.14);
+  --margin-line: rgba(176, 36, 36, 0.42);
+  --section-rule: rgba(34, 78, 130, 0.24);
+  --section-rule-strong: rgba(138, 26, 26, 0.45);
+  --ledger-col-rule: rgba(34, 78, 130, 0.25);
+  --row-alt-bg: rgba(138, 108, 62, 0.045);
+  --row-hover-bg: rgba(180, 136, 62, 0.1);
+
+  --cloth-red: #86181c;
+  --cloth-binding: #5c0e11;
+  --cloth-text: #fdf6e7;
+  --stitch-color: #eed6a4;
+  --header-btn-bg: #691215;
+  --header-btn-hover: #9a1e23;
+  --header-btn-border: #e5c687;
+
+  --ink-primary: #221d17;
+  --ink-secondary: #4f463a;
+  --ink-muted: #6f6353;
+  --ink-blue: #153e75;
+  --ink-blue-soft: rgba(21, 62, 117, 0.08);
+
+  --input-bg: #fffdf7;
+  --input-border: #b8a684;
+  --input-focus: #153e75;
+  --option-bg: #fffdf7;
+
+  --btn-bg: #f1e6ce;
+  --btn-hover: #e7d7b6;
+  --btn-border: #9f8b67;
+  --btn-text: #1f2b3d;
+
+  --btn-primary-bg: #86181c;
+  --btn-primary-hover: #6e1215;
+  --btn-primary-border: #5a0e11;
+  --btn-primary-text: #fdf6e7;
+
+  --stamp-red: #a91818;
+  --stamp-warn: #b53a14;
+  --stamp-bg: rgba(169, 24, 24, 0.06);
+
+  --ok-ink: #1e6234;
+  --ok-bg: rgba(30, 98, 52, 0.07);
+  --ok-border: rgba(30, 98, 52, 0.42);
+
+  --info-ink: #153e75;
+  --info-bg: rgba(21, 62, 117, 0.07);
+  --info-border: rgba(21, 62, 117, 0.35);
+
+  --cat-food-ink: #7d4a06;
+  --cat-food-border: rgba(125, 74, 6, 0.4);
+  --cat-transport-ink: #153e75;
+  --cat-transport-border: rgba(21, 62, 117, 0.4);
+  --cat-shopping-ink: #6a214a;
+  --cat-shopping-border: rgba(106, 33, 74, 0.4);
+  --cat-other-ink: #4f463a;
+  --cat-other-border: rgba(79, 70, 58, 0.38);
+}
+
+/* --- Base & Reset --- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
 body {
-  font-family: Arial, sans-serif;
-  background-color: #f4f4f9;
-  display: flex;
-  justify-content: center;
-  padding-top: 40px;
+  margin: 0;
+  min-height: 100vh;
+  padding: 24px 14px 44px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--ink-primary);
+  background-color: var(--desk-bg);
+  background-image: var(--desk-bg-image);
+  overflow-x: hidden;
+  transition: background-color 0.25s ease, color 0.2s ease;
 }
 
+/* --- Main Bahi-Khata Ledger Book Page --- */
 .container {
-  background-color: white;
-  padding: 25px;
-  border-radius: 8px;
-  width: 380px;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 660px;
+  margin: 0 auto;
+  padding-bottom: 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  background-color: var(--paper-bg);
+  /* Classic double crimson vertical margin rule + horizontal ruled ledger lines */
+  background-image:
+    linear-gradient(
+      90deg,
+      transparent 24px,
+      var(--margin-line) 24px,
+      var(--margin-line) 25px,
+      transparent 25px,
+      transparent 28px,
+      var(--margin-line) 28px,
+      var(--margin-line) 29px,
+      transparent 29px
+    ),
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0px,
+      transparent 31px,
+      var(--rule-line) 31px,
+      var(--rule-line) 32px
+    );
+  border: 1px solid var(--book-border);
+  border-radius: 2px;
+  box-shadow: var(--book-shadow);
+  transition: background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
-h1, h2 {
-  text-align: center;
-  color: #333;
+/* --- Deep Red Cloth Header with Stitched Thread Border --- */
+.header-bar {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 20px 22px;
+  background-color: var(--cloth-red);
+  /* Subtle matte woven cloth cross-hatch texture */
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      rgba(0, 0, 0, 0.08) 0px,
+      rgba(0, 0, 0, 0.08) 1px,
+      transparent 1px,
+      transparent 4px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.04) 0px,
+      rgba(255, 255, 255, 0.04) 1px,
+      transparent 1px,
+      transparent 4px
+    );
+  border-bottom: 4px solid var(--cloth-binding);
 }
 
+/* Inset Cloth Stitching */
+.header-bar::after {
+  content: "";
+  position: absolute;
+  inset: 7px;
+  border: 1.5px dashed var(--stitch-color);
+  pointer-events: none;
+  opacity: 0.85;
+}
+
+.header-bar h1 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 1.48rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--cloth-text);
+}
+
+/* Theme Switcher Styled as a Stitched Cloth/Paper Ledger Tab */
+.theme-toggle {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 6px 12px;
+  background-color: var(--header-btn-bg);
+  color: var(--cloth-text);
+  border: 1px solid var(--header-btn-border);
+  border-radius: 2px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+}
+
+.theme-toggle:hover:not(:disabled) {
+  background-color: var(--header-btn-hover);
+}
+
+.theme-icon {
+  color: var(--stitch-color);
+  font-size: 0.92rem;
+  line-height: 1;
+}
+
+/* --- Ink-Blue Ledger Headings --- */
+.container > h2,
+.summary-heading,
+.scanner-label {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  color: var(--ink-blue);
+  letter-spacing: 0.02em;
+}
+
+.container > h2 {
+  margin: 0;
+  padding: 16px 22px 8px 44px;
+  font-size: 1.08rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+/* --- Shared Ruled Page Section Spacing --- */
+.quick-fill,
+.receipt-scanner,
+#expense-form,
+.monthly-summary {
+  padding: 14px 22px 14px 44px;
+  border-bottom: 1px solid var(--section-rule);
+}
+
+#expense-form,
+.monthly-summary {
+  border-bottom: 3px double var(--section-rule-strong);
+}
+
+/* --- Form Controls (Flat Paper Entry Fields) --- */
+input,
+select,
+button {
+  font-family: inherit;
+  font-size: 0.94rem;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="date"],
+select {
+  width: 100%;
+  min-height: 42px;
+  padding: 8px 11px;
+  color: var(--ink-primary);
+  background-color: var(--input-bg);
+  border: 1px solid var(--input-border);
+  border-radius: 2px;
+  outline: none;
+  transition: border-color 0.15s ease, background-color 0.2s ease;
+}
+
+input::placeholder {
+  color: var(--ink-muted);
+}
+
+input:focus,
+select:focus {
+  border-color: var(--input-focus);
+  box-shadow: inset 0 0 0 1px var(--input-focus);
+}
+
+select option {
+  background-color: var(--option-bg);
+  color: var(--ink-primary);
+}
+
+/* --- Flat Ledger Buttons --- */
+button {
+  min-height: 42px;
+  padding: 8px 15px;
+  font-weight: 700;
+  color: var(--btn-text);
+  background-color: var(--btn-bg);
+  border: 1px solid var(--btn-border);
+  border-radius: 2px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, border-color 0.15s ease, opacity 0.15s ease;
+}
+
+button:hover:not(:disabled) {
+  background-color: var(--btn-hover);
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* --- Section 1: Quick Fill --- */
 .quick-fill {
   display: flex;
+  align-items: center;
   gap: 8px;
-  margin-bottom: 15px;
 }
 
 .quick-fill input {
   flex: 1;
+  min-width: 0;
 }
 
 #fill-btn {
-  background-color: #6c757d;
-  padding: 10px 14px;
+  color: var(--ink-blue);
+  border-color: var(--ink-blue);
 }
 
-#fill-btn:hover {
-  background-color: #5a6268;
-}
-
-form {
+/* --- Section 2: Receipt Scanner --- */
+.receipt-scanner {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
 }
 
-input, select, button {
-  padding: 10px;
-  font-size: 16px;
-  border: 1px solid #ccc;
-  border-radius: 4px;
+.scanner-label {
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-transform: uppercase;
 }
 
-button {
-  background-color: #28a745;
-  color: white;
-  border: none;
+.scanner-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.scanner-controls input[type="file"] {
+  flex: 1;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  padding: 6px 8px;
+  font-size: 0.85rem;
+  color: var(--ink-secondary);
+  background-color: var(--input-bg);
+  border: 1px dashed var(--input-border);
+  border-radius: 2px;
   cursor: pointer;
 }
 
-button:hover {
-  background-color: #218838;
+.scanner-controls input[type="file"]::file-selector-button {
+  margin-right: 10px;
+  padding: 5px 10px;
+  border: 1px solid var(--btn-border);
+  border-radius: 2px;
+  background-color: var(--btn-bg);
+  color: var(--ink-primary);
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
 }
 
-ul {
-  list-style-type: none;
+.scanner-controls input[type="file"]::file-selector-button:hover {
+  background-color: var(--btn-hover);
+}
+
+#scan-btn,
+#save-budget-btn {
+  color: var(--ink-blue);
+  border-color: var(--ink-blue);
+}
+
+/* --- Section 3: Expense Entry Form --- */
+#expense-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+#suggestion-hint {
+  grid-column: 1 / -1;
+  order: 1;
+  margin: 0;
+  font-size: 0.84rem;
+  font-style: italic;
+  color: var(--ink-blue);
+  line-height: 1.4;
+}
+
+#suggestion-hint:empty {
+  display: none;
+}
+
+#expense-form button[type="submit"] {
+  grid-column: 1 / -1;
+  order: 2;
+  width: 100%;
+  margin-top: 2px;
+  background-color: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+  border-color: var(--btn-primary-border);
+  font-family: Georgia, "Times New Roman", Times, serif;
+  letter-spacing: 0.03em;
+}
+
+#expense-form button[type="submit"]:hover:not(:disabled) {
+  background-color: var(--btn-primary-hover);
+}
+
+/* --- Section 4: Monthly Summary & Budget Register --- */
+.monthly-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.summary-heading {
+  margin: 0;
+  font-size: 1.04rem;
+  font-weight: 700;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--section-rule);
+}
+
+#current-month-label {
+  font-style: italic;
+}
+
+/* Classic 2-Column Ledger Balance Box */
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  background-color: var(--paper-inset);
+  border-top: 2px solid var(--ink-blue);
+  border-bottom: 2px solid var(--ink-blue);
+  border-left: 1px solid var(--ledger-col-rule);
+  border-right: 1px solid var(--ledger-col-rule);
+}
+
+.summary-card {
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.summary-card:first-child {
+  border-right: 1px solid var(--ledger-col-rule);
+}
+
+.summary-label {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink-blue);
+}
+
+.summary-value {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+  font-variant-numeric: tabular-nums;
+  word-break: break-word;
+}
+
+.budget-form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+}
+
+.budget-form input {
+  flex: 1;
+  min-width: 0;
+}
+
+/* --- Status Notes & Red Rubber-Stamp Warnings --- */
+.inline-alert,
+.scan-status,
+.unusual-warning,
+.budget-status {
+  margin: 0;
+  line-height: 1.45;
+}
+
+.inline-alert:empty,
+.scan-status:empty,
+.unusual-warning:empty,
+.budget-status:empty {
+  display: none;
+}
+
+.inline-alert,
+.unusual-warning {
+  margin: 10px 22px 2px 44px;
+}
+
+.scan-status {
+  padding: 8px 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border-radius: 2px;
+}
+
+.scan-status.loading {
+  color: var(--info-ink);
+  background-color: var(--info-bg);
+  border: 1px solid var(--info-border);
+}
+
+.scan-status.success {
+  color: var(--ok-ink);
+  background-color: var(--ok-bg);
+  border: 1px solid var(--ok-border);
+}
+
+.budget-status.neutral {
+  padding: 6px 10px;
+  font-size: 0.86rem;
+  font-style: italic;
+  color: var(--ink-secondary);
+  border-left: 3px solid var(--ink-blue);
+  background-color: var(--ink-blue-soft);
+}
+
+.budget-status.ok {
+  padding: 8px 11px;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--ok-ink);
+  background-color: var(--ok-bg);
+  border: 1px solid var(--ok-border);
+  border-radius: 2px;
+}
+
+/* Red Rubber-Stamp Style for Budget Warnings & Alerts */
+.budget-status.warning,
+.budget-status.over,
+.unusual-warning,
+.inline-alert.error,
+.scan-status.error {
+  padding: 9px 13px;
+  color: var(--stamp-red);
+  background-color: var(--stamp-bg);
+  border: 2px solid var(--stamp-red);
+  outline: 1.5px solid var(--stamp-red);
+  outline-offset: 2px;
+  border-radius: 2px;
+  font-family: "Courier New", Courier, Georgia, serif;
+  font-size: 0.84rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  transform: rotate(-0.7deg);
+  opacity: 0.94;
+}
+
+.budget-status.warning {
+  margin: 4px 3px 2px;
+  color: var(--stamp-warn);
+  border-color: var(--stamp-warn);
+  outline-color: var(--stamp-warn);
+}
+
+.budget-status.over {
+  margin: 4px 3px 2px;
+  border-width: 2.5px;
+  transform: rotate(-1deg);
+}
+
+/* --- Accounting Grand Total Bar (keeps amount directly beside ₹) --- */
+.total {
+  margin: 0 22px 12px 44px;
+  padding: 10px 12px;
+  display: block;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--ink-blue);
+  background-color: var(--paper-inset);
+  border-top: 1px solid var(--ink-blue);
+  border-bottom: 3px double var(--ink-blue);
+}
+
+#total-amount {
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+/* --- Ruled Ledger Rows for Expenses --- */
+#expense-list {
+  list-style: none;
+  margin: 0 22px 0 44px;
   padding: 0;
+  border-top: 2px solid var(--ink-blue);
+  border-bottom: 2px solid var(--ink-blue);
 }
 
-li {
-  background-color: #e9ecef;
-  padding: 10px;
-  margin-bottom: 8px;
-  border-radius: 4px;
+.expense-item {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 8px;
+  gap: 12px;
+  padding: 10px 8px;
+  border-bottom: 1px solid var(--section-rule);
+  background-color: transparent;
+  transition: background-color 0.15s ease;
+}
+
+.expense-item:nth-child(even) {
+  background-color: var(--row-alt-bg);
+}
+
+.expense-item:hover {
+  background-color: var(--row-hover-bg);
+}
+
+.expense-item:last-child {
+  border-bottom: none;
+}
+
+.expense-main {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  flex: 1;
+}
+
+/* Flat Ink-Stamped Category Tag */
+.category-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3px 7px;
+  border: 1px solid currentColor;
+  border-radius: 2px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  flex-shrink: 0;
+}
+
+.category-badge.cat-food {
+  color: var(--cat-food-ink);
+  border-color: var(--cat-food-border);
+}
+
+.category-badge.cat-transport {
+  color: var(--cat-transport-ink);
+  border-color: var(--cat-transport-border);
+}
+
+.category-badge.cat-shopping {
+  color: var(--cat-shopping-ink);
+  border-color: var(--cat-shopping-border);
+}
+
+.category-badge.cat-other {
+  color: var(--cat-other-ink);
+  border-color: var(--cat-other-border);
+}
+
+.expense-meta {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.expense-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+  word-break: break-word;
+}
+
+.expense-date {
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Right Ledger Amount Column with Vertical Rule */
+.expense-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-left: 12px;
+  border-left: 1px solid var(--ledger-col-rule);
+  flex-shrink: 0;
+}
+
+.expense-amount {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  min-width: 64px;
+  text-align: right;
 }
 
 .actions {
   display: flex;
   gap: 6px;
-  flex-shrink: 0;
+}
+
+.edit-btn,
+.delete-btn {
+  min-height: 34px;
+  padding: 5px 10px;
+  font-size: 0.78rem;
+  border-radius: 2px;
 }
 
 .edit-btn {
-  background-color: #007bff;
-  padding: 5px 10px;
-  font-size: 14px;
+  color: var(--info-ink);
+  background-color: var(--info-bg);
+  border-color: var(--info-border);
 }
 
 .edit-btn:hover {
-  background-color: #0056b3;
+  background-color: var(--ink-blue-soft);
 }
 
 .delete-btn {
-  background-color: #dc3545;
-  padding: 5px 10px;
-  font-size: 14px;
+  color: var(--stamp-red);
+  background-color: var(--stamp-bg);
+  border-color: var(--stamp-red);
 }
 
 .delete-btn:hover {
-  background-color: #c82333;
+  opacity: 0.85;
 }
 
-.total {
+.empty-state {
   text-align: center;
-  font-size: 18px;
-  font-weight: bold;
-  color: #222;
-  background-color: #d4edda;
-  padding: 10px;
-  border-radius: 4px;
-  margin: 10px 0;
+  padding: 20px 12px;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-style: italic;
+  color: var(--ink-muted);
+  font-size: 0.92rem;
+}
+
+/* --- Phone-Friendly Responsive Layout --- */
+@media (max-width: 540px) {
+  body {
+    padding: 12px 8px 30px;
+    font-size: 14.5px;
+  }
+
+  .container {
+    background-image:
+      linear-gradient(
+        90deg,
+        transparent 10px,
+        var(--margin-line) 10px,
+        var(--margin-line) 11px,
+        transparent 11px,
+        transparent 14px,
+        var(--margin-line) 14px,
+        var(--margin-line) 15px,
+        transparent 15px
+      ),
+      repeating-linear-gradient(
+        to bottom,
+        transparent 0px,
+        transparent 31px,
+        var(--rule-line) 31px,
+        var(--rule-line) 32px
+      );
+  }
+
+  .header-bar {
+    padding: 16px 14px;
+  }
+
+  .header-bar::after {
+    inset: 5px;
+  }
+
+  .header-bar h1 {
+    font-size: 1.24rem;
+  }
+
+  .quick-fill,
+  .receipt-scanner,
+  #expense-form,
+  .monthly-summary {
+    padding: 12px 14px 12px 26px;
+  }
+
+  .container > h2 {
+    padding: 14px 14px 8px 26px;
+  }
+
+  .total,
+  #expense-list {
+    margin-left: 26px;
+    margin-right: 14px;
+  }
+
+  .inline-alert,
+  .unusual-warning {
+    margin-left: 26px;
+    margin-right: 14px;
+  }
+
+  #expense-form {
+    grid-template-columns: 1fr;
+  }
+
+  .scanner-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .budget-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .expense-item {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .expense-right {
+    justify-content: space-between;
+    padding-left: 0;
+    padding-top: 8px;
+    border-left: none;
+    border-top: 1px dashed var(--ledger-col-rule);
+  }
+
+  .expense-amount {
+    text-align: left;
+  }
+
+  .budget-status.warning,
+  .budget-status.over,
+  .unusual-warning,
+  .inline-alert.error,
+  .scan-status.error {
+    transform: rotate(-0.4deg);
+  }
+}
+
+@media (max-width: 380px) {
+  .summary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .summary-card:first-child {
+    border-right: none;
+    border-bottom: 1px solid var(--ledger-col-rule);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
 }
