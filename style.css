@@ -1,51 +1,37 @@
 /* --- Bahi-Khata Theme Tokens --- */
 
-/* Dark Mode (Default): Ledger Book on Dark Wood Under a Warm Desk Lamp */
+/* Dark Mode (Default) */
 :root {
   color-scheme: dark;
 
-  --desk-bg: #17100b;
-  --desk-bg-image:
-    radial-gradient(
-      ellipse 880px 640px at 50% 160px,
-      rgba(235, 174, 92, 0.2) 0%,
-      rgba(168, 106, 44, 0.08) 46%,
-      rgba(8, 5, 3, 0.52) 100%
-    ),
-    repeating-linear-gradient(
-      90deg,
-      rgba(255, 220, 175, 0.025) 0px,
-      rgba(255, 220, 175, 0.025) 2px,
-      transparent 2px,
-      transparent 14px,
-      rgba(0, 0, 0, 0.14) 14px,
-      rgba(0, 0, 0, 0.14) 16px,
-      transparent 16px,
-      transparent 34px
-    ),
-    repeating-linear-gradient(
-      90deg,
-      transparent 0px,
-      transparent 48px,
-      rgba(92, 56, 28, 0.09) 48px,
-      rgba(92, 56, 28, 0.09) 76px,
-      transparent 76px,
-      transparent 128px
-    ),
-    repeating-linear-gradient(
-      90deg,
-      transparent 0px,
-      transparent 179px,
-      rgba(0, 0, 0, 0.24) 179px,
-      rgba(0, 0, 0, 0.24) 181px
-    );
+  --page-bg: #2e0406;
+  --page-bg-image: url("bg-dark.jpg");
 
   --paper-bg: #261f17;
   --paper-inset: #201a13;
   --book-border: #4d3d2c;
+  --stack-page-1: #211a13;
+  --stack-border-1: #453626;
+  --stack-page-2: #1b150f;
+  --stack-border-2: #3a2d1f;
   --book-shadow:
-    0 20px 46px rgba(0, 0, 0, 0.72),
-    0 6px 16px rgba(0, 0, 0, 0.5);
+    0 1px 3px rgba(0, 0, 0, 0.72),
+    3px 3px 0 0 var(--stack-page-1),
+    3px 3px 0 1px var(--stack-border-1),
+    4px 5px 5px rgba(0, 0, 0, 0.56),
+    6px 6px 0 0 var(--stack-page-2),
+    6px 6px 0 1px var(--stack-border-2),
+    8px 10px 10px -1px rgba(0, 0, 0, 0.76),
+    15px 20px 30px -4px rgba(0, 0, 0, 0.68),
+    24px 32px 56px 2px rgba(0, 0, 0, 0.54);
+  --book-shadow-mobile:
+    0 1px 2px rgba(0, 0, 0, 0.72),
+    2px 2px 0 0 var(--stack-page-1),
+    2px 2px 0 1px var(--stack-border-1),
+    4px 4px 0 0 var(--stack-page-2),
+    4px 4px 0 1px var(--stack-border-2),
+    6px 8px 10px -1px rgba(0, 0, 0, 0.72),
+    10px 14px 22px -2px rgba(0, 0, 0, 0.6);
 
   --rule-line: rgba(218, 185, 132, 0.13);
   --margin-line: rgba(196, 78, 72, 0.45);
@@ -87,6 +73,7 @@
   --stamp-red: #f0746b;
   --stamp-warn: #f29463;
   --stamp-bg: rgba(240, 116, 107, 0.1);
+  --warn-bg: rgba(242, 148, 99, 0.12);
 
   --ok-ink: #8fd19e;
   --ok-bg: rgba(143, 209, 158, 0.1);
@@ -104,54 +91,44 @@
   --cat-shopping-border: rgba(212, 163, 196, 0.45);
   --cat-other-ink: #cbb999;
   --cat-other-border: rgba(203, 185, 153, 0.4);
+
+  --chart-bar-past: #6f9bc7;
+  --chart-bar-current: #c9524d;
+  --chart-grid-line: rgba(218, 185, 132, 0.16);
 }
 
-/* Light Mode: Daylight Cream Ruled Bahi-Khata on a Warm Wooden Desk */
+/* Light Mode */
 [data-theme="light"] {
   color-scheme: light;
 
-  --desk-bg: #c8b08e;
-  --desk-bg-image:
-    radial-gradient(
-      ellipse 980px 720px at 50% 180px,
-      rgba(255, 248, 232, 0.24) 0%,
-      rgba(130, 92, 52, 0.06) 62%,
-      rgba(74, 48, 22, 0.22) 100%
-    ),
-    repeating-linear-gradient(
-      90deg,
-      rgba(255, 246, 228, 0.08) 0px,
-      rgba(255, 246, 228, 0.08) 2px,
-      transparent 2px,
-      transparent 13px,
-      rgba(94, 62, 30, 0.055) 13px,
-      rgba(94, 62, 30, 0.055) 15px,
-      transparent 15px,
-      transparent 33px
-    ),
-    repeating-linear-gradient(
-      90deg,
-      transparent 0px,
-      transparent 44px,
-      rgba(118, 80, 40, 0.06) 44px,
-      rgba(118, 80, 40, 0.06) 74px,
-      transparent 74px,
-      transparent 126px
-    ),
-    repeating-linear-gradient(
-      90deg,
-      transparent 0px,
-      transparent 179px,
-      rgba(76, 48, 22, 0.11) 179px,
-      rgba(76, 48, 22, 0.11) 181px
-    );
+  --page-bg: #e7d5b5;
+  --page-bg-image: url("bg-light.jpg");
 
   --paper-bg: #fbf5e6;
   --paper-inset: #f4ebd6;
   --book-border: #b8a37e;
+  --stack-page-1: #f2e8d2;
+  --stack-border-1: #ae9770;
+  --stack-page-2: #e7dbc0;
+  --stack-border-2: #9f8760;
   --book-shadow:
-    0 16px 36px rgba(56, 36, 16, 0.28),
-    0 4px 10px rgba(56, 36, 16, 0.16);
+    0 1px 3px rgba(34, 18, 6, 0.44),
+    3px 3px 0 0 var(--stack-page-1),
+    3px 3px 0 1px var(--stack-border-1),
+    4px 5px 4px rgba(34, 18, 6, 0.28),
+    6px 6px 0 0 var(--stack-page-2),
+    6px 6px 0 1px var(--stack-border-2),
+    8px 10px 10px -1px rgba(30, 15, 5, 0.48),
+    15px 20px 28px -4px rgba(28, 14, 4, 0.38),
+    24px 32px 52px 2px rgba(24, 12, 3, 0.26);
+  --book-shadow-mobile:
+    0 1px 2px rgba(34, 18, 6, 0.44),
+    2px 2px 0 0 var(--stack-page-1),
+    2px 2px 0 1px var(--stack-border-1),
+    4px 4px 0 0 var(--stack-page-2),
+    4px 4px 0 1px var(--stack-border-2),
+    6px 8px 10px -1px rgba(30, 15, 5, 0.45),
+    10px 14px 20px -2px rgba(26, 13, 4, 0.34);
 
   --rule-line: rgba(34, 78, 130, 0.14);
   --margin-line: rgba(176, 36, 36, 0.42);
@@ -193,6 +170,7 @@
   --stamp-red: #a91818;
   --stamp-warn: #b53a14;
   --stamp-bg: rgba(169, 24, 24, 0.06);
+  --warn-bg: rgba(181, 58, 20, 0.08);
 
   --ok-ink: #1e6234;
   --ok-bg: rgba(30, 98, 52, 0.07);
@@ -210,6 +188,10 @@
   --cat-shopping-border: rgba(106, 33, 74, 0.4);
   --cat-other-ink: #4f463a;
   --cat-other-border: rgba(79, 70, 58, 0.38);
+
+  --chart-bar-past: #24518a;
+  --chart-bar-current: #8f1d21;
+  --chart-grid-line: rgba(34, 78, 130, 0.16);
 }
 
 /* --- Base & Reset --- */
@@ -221,18 +203,23 @@
 
 html {
   -webkit-text-size-adjust: 100%;
+  overflow-x: hidden;
 }
 
 body {
   margin: 0;
   min-height: 100vh;
-  padding: 24px 14px 44px;
+  padding: 28px 24px 52px;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   font-size: 15px;
   line-height: 1.5;
   color: var(--ink-primary);
-  background-color: var(--desk-bg);
-  background-image: var(--desk-bg-image);
+  background-color: var(--page-bg);
+  background-image: var(--page-bg-image);
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
   overflow-x: hidden;
   transition: background-color 0.25s ease, color 0.2s ease;
 }
@@ -240,7 +227,7 @@ body {
 /* --- Main Bahi-Khata Ledger Book Page --- */
 .container {
   width: 100%;
-  max-width: 660px;
+  max-width: min(580px, 64vw);
   margin: 0 auto;
   padding-bottom: 26px;
   display: flex;
@@ -350,16 +337,79 @@ body {
   line-height: 1;
 }
 
+/* --- Ledger Index Tabs (Tracker / Charts) --- */
+.ledger-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding: 12px 22px 10px 44px;
+  border-bottom: 3px double var(--section-rule-strong);
+}
+
+.ledger-tab {
+  min-height: 40px;
+  padding: 8px 14px;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink-blue);
+  background-color: var(--paper-inset);
+  border: 1px solid var(--input-border);
+  border-bottom: 2px solid var(--input-border);
+  border-radius: 2px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.ledger-tab:hover:not(.is-active) {
+  background-color: var(--btn-bg);
+  border-color: var(--ink-blue);
+}
+
+.ledger-tab.is-active,
+.ledger-tab[aria-selected="true"] {
+  color: var(--btn-primary-text);
+  background-color: var(--btn-primary-bg);
+  border-color: var(--btn-primary-border);
+  border-bottom: 3px solid var(--stitch-color);
+}
+
+.ledger-tab:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--input-focus);
+  outline-offset: 2px;
+}
+
+.tab-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.tab-panel[hidden] {
+  display: none;
+}
+
 /* --- Ink-Blue Ledger Headings --- */
 .container > h2,
+.tab-panel > h2,
+.expenses-header h2,
+.form-heading,
 .summary-heading,
+.charts-heading,
+.chart-title,
+.ask-heading,
+.backup-heading,
 .scanner-label {
   font-family: Georgia, "Times New Roman", Times, serif;
   color: var(--ink-blue);
   letter-spacing: 0.02em;
 }
 
-.container > h2 {
+.container > h2,
+.tab-panel > h2 {
   margin: 0;
   padding: 16px 22px 8px 44px;
   font-size: 1.08rem;
@@ -367,18 +417,50 @@ body {
   text-transform: uppercase;
 }
 
+.expenses-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 16px 22px 8px 44px;
+}
+
+.expenses-header h2 {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.all-time-count {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 0.84rem;
+  font-style: italic;
+  color: var(--ink-muted);
+}
+
 /* --- Shared Ruled Page Section Spacing --- */
 .quick-fill,
 .receipt-scanner,
 #expense-form,
-.monthly-summary {
+.monthly-summary,
+.charts-section,
+.ask-section {
   padding: 14px 22px 14px 44px;
   border-bottom: 1px solid var(--section-rule);
 }
 
 #expense-form,
-.monthly-summary {
+.monthly-summary,
+.charts-section,
+.ask-section {
   border-bottom: 3px double var(--section-rule-strong);
+}
+
+#panel-charts .charts-section {
+  border-bottom: none;
+  padding-top: 16px;
 }
 
 /* --- Form Controls (Flat Paper Entry Fields) --- */
@@ -390,6 +472,7 @@ button {
 }
 
 input[type="text"],
+input[type="search"],
 input[type="number"],
 input[type="date"],
 select {
@@ -522,6 +605,44 @@ button:disabled {
   gap: 10px;
 }
 
+.form-header {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--section-rule);
+}
+
+.form-heading {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.form-mode-tag {
+  display: inline-block;
+  padding: 2px 8px;
+  font-family: "Courier New", Courier, Georgia, serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--ink-blue);
+  background-color: var(--ink-blue-soft);
+  border: 1px solid var(--info-border);
+  border-radius: 2px;
+}
+
+.form-mode-tag.is-editing {
+  color: var(--stamp-red);
+  background-color: var(--stamp-bg);
+  border-color: var(--stamp-red);
+}
+
 #suggestion-hint {
   grid-column: 1 / -1;
   order: 1;
@@ -536,11 +657,16 @@ button:disabled {
   display: none;
 }
 
-#expense-form button[type="submit"] {
+.form-actions {
   grid-column: 1 / -1;
   order: 2;
-  width: 100%;
+  display: flex;
+  gap: 8px;
   margin-top: 2px;
+}
+
+#expense-form button[type="submit"] {
+  flex: 1;
   background-color: var(--btn-primary-bg);
   color: var(--btn-primary-text);
   border-color: var(--btn-primary-border);
@@ -550,6 +676,16 @@ button:disabled {
 
 #expense-form button[type="submit"]:hover:not(:disabled) {
   background-color: var(--btn-primary-hover);
+}
+
+.cancel-edit-btn {
+  color: var(--ink-secondary);
+  background-color: var(--btn-bg);
+  border-color: var(--btn-border);
+}
+
+.cancel-edit-btn[hidden] {
+  display: none;
 }
 
 /* --- Section 4: Monthly Summary & Budget Register --- */
@@ -612,6 +748,123 @@ button:disabled {
   word-break: break-word;
 }
 
+.summary-sub {
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+  line-height: 1.35;
+}
+
+/* Monthly Insight Ledger Note */
+.monthly-insight {
+  margin: 0;
+  padding: 8px 11px;
+  font-size: 0.86rem;
+  line-height: 1.48;
+  color: var(--ink-primary);
+  background-color: var(--paper-inset);
+  border: 1px solid var(--ledger-col-rule);
+  border-left: 3px solid var(--ink-blue);
+}
+
+.monthly-insight-label {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-weight: 700;
+  color: var(--ink-blue);
+}
+
+/* Ruled Ledger Budget Progress Bar & Stamp Badge */
+.budget-progress {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.budget-progress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.budget-progress-label {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--ink-blue);
+}
+
+.pill.budget-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border: 1px solid var(--input-border);
+  border-radius: 2px;
+  font-family: "Courier New", Courier, Georgia, serif;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.pill.budget-badge.neutral {
+  color: var(--ink-secondary);
+  background-color: var(--paper-inset);
+  border-color: var(--input-border);
+}
+
+.pill.budget-badge.ok {
+  color: var(--ok-ink);
+  background-color: var(--ok-bg);
+  border-color: var(--ok-border);
+}
+
+.pill.budget-badge.warning {
+  color: var(--stamp-warn);
+  background-color: var(--warn-bg);
+  border-color: var(--stamp-warn);
+}
+
+.pill.budget-badge.over {
+  color: var(--stamp-red);
+  background-color: var(--stamp-bg);
+  border: 1.5px solid var(--stamp-red);
+}
+
+.progress-track {
+  width: 100%;
+  height: 10px;
+  background-color: var(--input-bg);
+  border: 1px solid var(--input-border);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background-color: var(--ink-blue);
+  transition: width 0.25s ease, background-color 0.2s ease;
+}
+
+.progress-fill.neutral {
+  background-color: var(--ink-muted);
+}
+
+.progress-fill.ok {
+  background-color: var(--ok-ink);
+}
+
+.progress-fill.warning {
+  background-color: var(--stamp-warn);
+}
+
+.progress-fill.over {
+  background-color: var(--stamp-red);
+}
+
 .budget-form {
   display: flex;
   align-items: center;
@@ -624,11 +877,427 @@ button:disabled {
   min-width: 0;
 }
 
+/* --- Section 5: Bahi-Khata Spending Charts --- */
+.charts-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.charts-heading {
+  margin: 0;
+  font-size: 1.04rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--section-rule);
+}
+
+.chart-block {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.chart-block-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chart-title {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.chart-subtitle {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 0.8rem;
+  font-style: italic;
+  color: var(--ink-muted);
+}
+
+.chart-legend {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.75rem;
+  color: var(--ink-secondary);
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.legend-swatch {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 1px;
+}
+
+.swatch-past {
+  background-color: var(--chart-bar-past);
+}
+
+.swatch-current {
+  background-color: var(--chart-bar-current);
+}
+
+/* Ledger Frame Shared by Both Charts */
+.category-chart,
+.monthly-trend-chart {
+  background-color: var(--paper-inset);
+  border-top: 2px solid var(--ink-blue);
+  border-bottom: 2px solid var(--ink-blue);
+  border-left: 1px solid var(--ledger-col-rule);
+  border-right: 1px solid var(--ledger-col-rule);
+  padding: 12px;
+}
+
+.chart-empty {
+  margin: 0;
+  padding: 14px 8px;
+  text-align: center;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-style: italic;
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+}
+
+/* Chart 1: Horizontal Category Bars */
+.category-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.category-bar-row {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.category-bar-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.category-bar-name {
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.category-bar-name.cat-food {
+  color: var(--cat-food-ink);
+}
+
+.category-bar-name.cat-transport {
+  color: var(--cat-transport-ink);
+}
+
+.category-bar-name.cat-shopping {
+  color: var(--cat-shopping-ink);
+}
+
+.category-bar-name.cat-other {
+  color: var(--cat-other-ink);
+}
+
+.category-bar-stats {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.category-bar-pct {
+  color: var(--ink-muted);
+  font-weight: 600;
+  font-size: 0.8rem;
+  margin-left: 4px;
+}
+
+.category-bar-track {
+  width: 100%;
+  height: 11px;
+  background-color: var(--input-bg);
+  border: 1px solid var(--input-border);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.category-bar-fill {
+  height: 100%;
+  width: 0%;
+  transition: width 0.25s ease;
+}
+
+.category-bar-fill.cat-food {
+  background-color: var(--cat-food-ink);
+}
+
+.category-bar-fill.cat-transport {
+  background-color: var(--cat-transport-ink);
+}
+
+.category-bar-fill.cat-shopping {
+  background-color: var(--cat-shopping-ink);
+}
+
+.category-bar-fill.cat-other {
+  background-color: var(--cat-other-ink);
+}
+
+/* Chart 2: Vertical 6-Month Bar Chart */
+.month-bars-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
+  align-items: end;
+}
+
+.month-bar-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+}
+
+.month-bar-value {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+  margin-bottom: 5px;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+.month-bar-value.is-zero {
+  color: var(--ink-muted);
+  font-weight: 400;
+}
+
+.month-bar-slot {
+  width: 100%;
+  height: 112px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 0 4px;
+  border-bottom: 2px solid var(--ink-blue);
+  background-image: repeating-linear-gradient(
+    to top,
+    transparent 0px,
+    transparent 27px,
+    var(--chart-grid-line) 27px,
+    var(--chart-grid-line) 28px
+  );
+}
+
+.month-bar-fill {
+  width: 100%;
+  max-width: 38px;
+  height: 0%;
+  background-color: var(--chart-bar-past);
+  border-radius: 1px 1px 0 0;
+  transition: height 0.25s ease;
+}
+
+.month-bar-col.is-current .month-bar-fill {
+  background-color: var(--chart-bar-current);
+}
+
+.month-bar-label {
+  margin-top: 6px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--ink-secondary);
+  text-align: center;
+  line-height: 1.15;
+}
+
+.month-bar-col.is-current .month-bar-label {
+  color: var(--ink-blue);
+  text-decoration: underline;
+}
+
+.month-bar-year {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 400;
+  color: var(--ink-muted);
+  margin-top: 1px;
+}
+
+/* --- Section 6: Ask Your Expenses Chat Box --- */
+.ask-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ask-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--section-rule);
+}
+
+.ask-heading {
+  margin: 0;
+  font-size: 1.04rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.ask-subtitle {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 0.8rem;
+  font-style: italic;
+  color: var(--ink-muted);
+}
+
+.ask-examples {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.ask-chip {
+  min-height: 32px;
+  padding: 4px 9px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink-blue);
+  background-color: var(--paper-inset);
+  border: 1px solid var(--info-border);
+  border-radius: 2px;
+  white-space: normal;
+  text-align: left;
+  line-height: 1.25;
+}
+
+.ask-chip:hover:not(:disabled) {
+  background-color: var(--ink-blue-soft);
+  border-color: var(--ink-blue);
+}
+
+.ask-messages {
+  background-color: var(--paper-inset);
+  border-top: 2px solid var(--ink-blue);
+  border-bottom: 2px solid var(--ink-blue);
+  border-left: 1px solid var(--ledger-col-rule);
+  border-right: 1px solid var(--ledger-col-rule);
+  padding: 10px 12px;
+  max-height: 270px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ask-msg {
+  padding: 7px 10px;
+  font-size: 0.88rem;
+  line-height: 1.45;
+  border-bottom: 1px dashed var(--ledger-col-rule);
+  word-break: break-word;
+}
+
+.ask-msg:last-child {
+  border-bottom: none;
+}
+
+.ask-msg-user {
+  border-left: 3px solid var(--cloth-red);
+  background-color: var(--row-alt-bg);
+}
+
+.ask-msg-bot {
+  border-left: 3px solid var(--ink-blue);
+}
+
+.ask-msg-unknown {
+  border-left: 3px solid var(--stamp-warn);
+  background-color: var(--warn-bg);
+}
+
+.ask-msg-role {
+  display: block;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 2px;
+}
+
+.ask-msg-bot .ask-msg-role {
+  color: var(--ink-blue);
+}
+
+.ask-msg-unknown .ask-msg-role {
+  color: var(--stamp-warn);
+}
+
+.ask-msg-text {
+  margin: 0;
+  color: var(--ink-primary);
+}
+
+.ask-msg-examples {
+  margin-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.ask-form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+}
+
+.ask-form input {
+  flex: 1;
+  min-width: 0;
+}
+
+#ask-submit-btn {
+  color: var(--ink-blue);
+  border-color: var(--ink-blue);
+}
+
 /* --- Status Notes & Red Rubber-Stamp Warnings --- */
 .inline-alert,
 .scan-status,
 .unusual-warning,
-.budget-status {
+.budget-status,
+.backup-status {
   margin: 0;
   line-height: 1.45;
 }
@@ -636,7 +1305,8 @@ button:disabled {
 .inline-alert:empty,
 .scan-status:empty,
 .unusual-warning:empty,
-.budget-status:empty {
+.budget-status:empty,
+.backup-status:empty {
   display: none;
 }
 
@@ -645,20 +1315,23 @@ button:disabled {
   margin: 10px 22px 2px 44px;
 }
 
-.scan-status {
+.scan-status,
+.backup-status {
   padding: 8px 10px;
   font-size: 0.85rem;
   font-weight: 600;
   border-radius: 2px;
 }
 
-.scan-status.loading {
+.scan-status.loading,
+.backup-status.neutral {
   color: var(--info-ink);
   background-color: var(--info-bg);
   border: 1px solid var(--info-border);
 }
 
-.scan-status.success {
+.scan-status.success,
+.backup-status.success {
   color: var(--ok-ink);
   background-color: var(--ok-bg);
   border: 1px solid var(--ok-border);
@@ -688,7 +1361,8 @@ button:disabled {
 .budget-status.over,
 .unusual-warning,
 .inline-alert.error,
-.scan-status.error {
+.scan-status.error,
+.backup-status.error {
   padding: 9px 13px;
   color: var(--stamp-red);
   background-color: var(--stamp-bg);
@@ -718,6 +1392,10 @@ button:disabled {
   transform: rotate(-1deg);
 }
 
+.backup-status.error {
+  margin: 4px 3px 2px;
+}
+
 /* --- Accounting Grand Total Bar (keeps amount directly beside ₹) --- */
 .total {
   margin: 0 22px 12px 44px;
@@ -737,6 +1415,50 @@ button:disabled {
   font-weight: 700;
   color: var(--ink-primary);
   font-variant-numeric: tabular-nums;
+}
+
+/* --- Expense Search & Filter Register Bar --- */
+.expense-filters {
+  margin: 0 22px 12px 44px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background-color: var(--paper-inset);
+  border: 1px solid var(--ledger-col-rule);
+  border-top: 1.5px solid var(--ink-blue);
+}
+
+.filter-controls {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 8px;
+  align-items: center;
+}
+
+#filter-search {
+  grid-column: 1 / -1;
+}
+
+.clear-filters-btn {
+  color: var(--ink-blue);
+  border-color: var(--ink-blue);
+  padding: 8px 12px;
+  font-size: 0.86rem;
+}
+
+.filtered-summary {
+  margin: 0;
+  padding-top: 6px;
+  border-top: 1px dashed var(--ledger-col-rule);
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 0.86rem;
+  color: var(--ink-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.filtered-summary strong {
+  color: var(--ink-primary);
 }
 
 /* --- Ruled Ledger Rows for Expenses --- */
@@ -897,14 +1619,69 @@ button:disabled {
   font-size: 0.92rem;
 }
 
+/* --- Section 7: Backup & Export Tools --- */
+.backup-section {
+  margin-top: 18px;
+  padding: 14px 22px 0 44px;
+  border-top: 3px double var(--section-rule-strong);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.backup-heading {
+  margin: 0;
+  font-size: 0.98rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.backup-actions {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+#export-backup-btn,
+#export-csv-btn {
+  color: var(--ink-blue);
+  border-color: var(--ink-blue);
+}
+
+#import-backup-btn {
+  color: var(--btn-primary-text);
+  background-color: var(--btn-primary-bg);
+  border-color: var(--btn-primary-border);
+}
+
+#import-backup-btn:hover:not(:disabled) {
+  background-color: var(--btn-primary-hover);
+}
+
+/* --- Tablet & Mobile Background Framing (Keeps Side Borders Unstretched) --- */
+@media (max-width: 768px) {
+  body {
+    padding: 18px 26px 40px;
+    background-size: 100% auto;
+    background-position: center top;
+    background-repeat: repeat-y;
+    background-attachment: scroll;
+  }
+
+  .container {
+    max-width: 580px;
+  }
+}
+
 /* --- Phone-Friendly Responsive Layout --- */
 @media (max-width: 540px) {
   body {
-    padding: 12px 8px 30px;
+    padding: 14px 22px 34px;
     font-size: 14.5px;
   }
 
   .container {
+    box-shadow: var(--book-shadow-mobile);
     background-image:
       linear-gradient(
         90deg,
@@ -938,18 +1715,37 @@ button:disabled {
     font-size: 1.24rem;
   }
 
+  .ledger-tabs {
+    padding: 10px 14px 8px 26px;
+    gap: 6px;
+  }
+
+  .ledger-tab {
+    font-size: 0.88rem;
+    padding: 8px 10px;
+  }
+
   .quick-fill,
   .receipt-scanner,
   #expense-form,
-  .monthly-summary {
+  .monthly-summary,
+  .charts-section,
+  .ask-section {
     padding: 12px 14px 12px 26px;
   }
 
-  .container > h2 {
+  .backup-section {
+    padding: 14px 14px 0 26px;
+  }
+
+  .container > h2,
+  .tab-panel > h2,
+  .expenses-header {
     padding: 14px 14px 8px 26px;
   }
 
   .total,
+  .expense-filters,
   #expense-list {
     margin-left: 26px;
     margin-right: 14px;
@@ -965,6 +1761,14 @@ button:disabled {
     grid-template-columns: 1fr;
   }
 
+  .filter-controls {
+    grid-template-columns: 1fr;
+  }
+
+  .backup-actions {
+    grid-template-columns: 1fr;
+  }
+
   .scanner-controls {
     flex-direction: column;
     align-items: stretch;
@@ -973,6 +1777,33 @@ button:disabled {
   .budget-form {
     flex-direction: column;
     align-items: stretch;
+  }
+
+  .ask-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .category-chart,
+  .monthly-trend-chart {
+    padding: 10px 8px;
+  }
+
+  .month-bars-grid {
+    gap: 4px;
+  }
+
+  .month-bar-slot {
+    height: 96px;
+    padding: 0 2px;
+  }
+
+  .month-bar-value {
+    font-size: 0.68rem;
+  }
+
+  .month-bar-label {
+    font-size: 0.72rem;
   }
 
   .expense-item {
@@ -997,12 +1828,17 @@ button:disabled {
   .budget-status.over,
   .unusual-warning,
   .inline-alert.error,
-  .scan-status.error {
+  .scan-status.error,
+  .backup-status.error {
     transform: rotate(-0.4deg);
   }
 }
 
 @media (max-width: 380px) {
+  body {
+    padding: 12px 18px 30px;
+  }
+
   .summary-grid {
     grid-template-columns: 1fr;
   }
@@ -1020,3 +1856,12 @@ button:disabled {
     transition-duration: 0.01ms !important;
   }
 }
+body::before, body::after { display: none !important; }
+
+html body {
+  background: #2a1512 url("bg-dark.jpeg") center / 100% 100% no-repeat fixed !important;
+}
+html[data-theme="light"] body {
+  background: #ead9b8 url("bg-light.jpeg") center / 100% 100% no-repeat fixed !important;
+}
+.container { max-width: min(660px, 100%) !important; }
