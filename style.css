@@ -1858,11 +1858,21 @@ button:disabled {
 }
 body::before, body::after { display: none !important; }
 
+html {
+  background: none !important;
+  height: auto !important;
+  overflow-x: clip !important;
+  overflow-y: visible !important;
+}
 html body {
-  background: #2a1512 url("bg-dark.jpeg") top center / 100% auto repeat-y scroll !important;
+  height: auto !important;
+  min-height: 100vh !important;
+  overflow-x: clip !important;
+  overflow-y: visible !important;
+  background: #2a1512 url("bg-dark.jpeg") top center / 100% auto repeat-y local !important;
 }
 html[data-theme="light"] body {
-  background: #ead9b8 url("bg-light.jpeg") top center / 100% auto repeat-y scroll !important;
+  background: #ead9b8 url("bg-light.jpeg") top center / 100% auto repeat-y local !important;
 }
 .container { max-width: min(660px, 100%) !important; }
 @media (max-width: 700px) {
